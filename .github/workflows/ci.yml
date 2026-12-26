@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build and test in the simulator
+        run: |
+          xcodebuild test -project BeautyCam.xcodeproj -scheme BeautyCam \
+            -destination 'platform=iOS Simulator,name=iPhone 17 Pro Max' -parallel-testing-enabled NO
+      - name: Build for iPhone and iPad
+        run: scripts/make-ipa.sh

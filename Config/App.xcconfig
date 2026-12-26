@@ -1,0 +1,17 @@
+// Everything that identifies this copy of the app. To use your own team, bundle ID, name or icon,
+// copy Local.example.xcconfig to Local.xcconfig, which git ignores, instead of editing this file.
+APP_DISPLAY_NAME = BeautyCam
+APP_BUNDLE_ID = com.generickle.beautycam
+APP_TEAM_ID =
+APP_ICON_NAME = AppIcon
+
+// Raise the version for each release, and the build number for each upload to App Store Connect.
+MARKETING_VERSION = 1.0.0
+CURRENT_PROJECT_VERSION = 1
+
+#include? "Local.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER = $(APP_BUNDLE_ID)
+DEVELOPMENT_TEAM = $(APP_TEAM_ID)
+INFOPLIST_KEY_CFBundleDisplayName = $(APP_DISPLAY_NAME)
+ASSETCATALOG_COMPILER_APPICON_NAME = $(APP_ICON_NAME)

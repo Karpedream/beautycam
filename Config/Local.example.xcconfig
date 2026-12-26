@@ -1,0 +1,11 @@
+// Copy this file to Config/Local.xcconfig and fill it in. Git ignores the copy.
+
+// Your team ID: Xcode > Settings > Accounts, or developer.apple.com/account. A free team works.
+APP_TEAM_ID = YOUR_TEAM_ID
+
+// Must be unique to you.
+APP_BUNDLE_ID = com.example.beautycam
+
+// Optional.
+// APP_DISPLAY_NAME = BeautyCam
+// APP_ICON_NAME = AppIcon

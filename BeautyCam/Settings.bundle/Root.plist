@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>StringsTable</key>
+	<string>Root</string>
+	<key>PreferenceSpecifiers</key>
+	<array>
+		<dict>
+			<key>FooterText</key>
+			<string>Sizes and ProRAW depend on the camera. If one is not available, the closest is used. Beauty photos are saved in the size chosen here, without HDR.</string>
+			<key>Title</key>
+			<string>Photos</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<string>heif</string>
+			<key>Key</key>
+			<string>photoFormat</string>
+			<key>Title</key>
+			<string>Format</string>
+			<key>Titles</key>
+			<array>
+				<string>High Efficiency (HEIF)</string>
+				<string>Most Compatible (JPEG)</string>
+				<string>Apple ProRAW</string>
+			</array>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Values</key>
+			<array>
+				<string>heif</string>
+				<string>jpeg</string>
+				<string>raw</string>
+			</array>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<string>24</string>
+			<key>Key</key>
+			<string>megapixels</string>
+			<key>Title</key>
+			<string>Resolution</string>
+			<key>Titles</key>
+			<array>
+				<string>12 MP</string>
+				<string>24 MP</string>
+				<string>48 MP</string>
+			</array>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Values</key>
+			<array>
+				<string>12</string>
+				<string>24</string>
+				<string>48</string>
+			</array>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>live</string>
+			<key>Title</key>
+			<string>Live Photo</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<false/>
+			<key>Key</key>
+			<string>mirrorFront</string>
+			<key>Title</key>
+			<string>Mirror Front Camera</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>autoFrame</string>
+			<key>Title</key>
+			<string>Auto Frame Groups</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<false/>
+			<key>Key</key>
+			<string>location</string>
+			<key>Title</key>
+			<string>Save Location</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>FooterText</key>
+			<string>With Beauty on, video records in HD at up to 30 fps without HDR.</string>
+			<key>Title</key>
+			<string>Video</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<string>1080-30</string>
+			<key>Key</key>
+			<string>video</string>
+			<key>Title</key>
+			<string>Record Video</string>
+			<key>Titles</key>
+			<array>
+				<string>HD at 30 fps</string>
+				<string>HD at 60 fps</string>
+				<string>4K at 24 fps</string>
+				<string>4K at 30 fps</string>
+				<string>4K at 60 fps</string>
+				<string>4K at 120 fps</string>
+			</array>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Values</key>
+			<array>
+				<string>1080-30</string>
+				<string>1080-60</string>
+				<string>2160-24</string>
+				<string>2160-30</string>
+				<string>2160-60</string>
+				<string>2160-120</string>
+			</array>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<string>1080-240</string>
+			<key>Key</key>
+			<string>slowMotion</string>
+			<key>Title</key>
+			<string>Record Slo-mo</string>
+			<key>Titles</key>
+			<array>
+				<string>HD at 120 fps</string>
+				<string>HD at 240 fps</string>
+				<string>4K at 120 fps</string>
+			</array>
+			<key>Type</key>
+			<string>PSMultiValueSpecifier</string>
+			<key>Values</key>
+			<array>
+				<string>1080-120</string>
+				<string>1080-240</string>
+				<string>2160-120</string>
+			</array>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>hdrVideo</string>
+			<key>Title</key>
+			<string>HDR Video</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>Title</key>
+			<string>Composition</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<false/>
+			<key>Key</key>
+			<string>grid</string>
+			<key>Title</key>
+			<string>Grid</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<false/>
+			<key>Key</key>
+			<string>level</string>
+			<key>Title</key>
+			<string>Level</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>scanCodes</string>
+			<key>Title</key>
+			<string>Scan QR Codes</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>FooterText</key>
+			<string>When off, the camera opens in Photo mode, or with the standard beauty strength.</string>
+			<key>Title</key>
+			<string>Preserve Settings</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>keepMode</string>
+			<key>Title</key>
+			<string>Camera Mode</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<true/>
+			<key>Key</key>
+			<string>preserveBeauty</string>
+			<key>Title</key>
+			<string>Beauty Settings</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+		<dict>
+			<key>FooterText</key>
+			<string>Apps installed from Xcode with a free account work for 7 days. Open the camera once to update this date.</string>
+			<key>Title</key>
+			<string>This Copy of the App</string>
+			<key>Type</key>
+			<string>PSGroupSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<string>Open the camera first</string>
+			<key>Key</key>
+			<string>expiryText</string>
+			<key>Title</key>
+			<string>Works Until</string>
+			<key>Type</key>
+			<string>PSTitleValueSpecifier</string>
+		</dict>
+		<dict>
+			<key>DefaultValue</key>
+			<false/>
+			<key>Key</key>
+			<string>expiryReminder</string>
+			<key>Title</key>
+			<string>Remind Me Before It Expires</string>
+			<key>Type</key>
+			<string>PSToggleSwitchSpecifier</string>
+		</dict>
+	</array>
+</dict>
+</plist>

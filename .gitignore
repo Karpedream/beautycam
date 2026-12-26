@@ -1,0 +1,23 @@
+.DS_Store
+build/
+DerivedData/
+*.xcarchive
+*.ipa
+*.xcresult
+xcuserdata/
+*.xcuserstate
+
+# This Mac's own team, bundle ID, name, icons and iPhone
+Config/Local.xcconfig
+Config/refresh.local
+BeautyCam/Personal.xcassets/
+Personal/
+
+# Signing files never belong in git
+*.mobileprovision
+*.provisionprofile
+*.p8
+*.p12
+*.cer
+*.key
+.env*

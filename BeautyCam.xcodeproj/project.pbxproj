@@ -1,0 +1,635 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BC0000000000000000000031 /* BeautyCamCapture.appex in Embed ExtensionKit Extensions */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000030 /* BeautyCamCapture.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		BC0000000000000000000041 /* BeautyCamControls.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000040 /* BeautyCamControls.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BC0000000000000000000032 /* Embed ExtensionKit Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(EXTENSIONS_FOLDER_PATH)";
+			dstSubfolderSpec = 16;
+			files = (
+				BC0000000000000000000031 /* BeautyCamCapture.appex in Embed ExtensionKit Extensions */,
+			);
+			name = "Embed ExtensionKit Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC0000000000000000000042 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BC0000000000000000000041 /* BeautyCamControls.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXContainerItemProxy section */
+		BC0000000000000000000013 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BC0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BC000000000000000000000A;
+			remoteInfo = BeautyCam;
+		};
+		BC0000000000000000000036 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BC0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BC0000000000000000000038;
+			remoteInfo = BeautyCamCapture;
+		};
+		BC0000000000000000000046 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BC0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BC0000000000000000000048;
+			remoteInfo = BeautyCamControls;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BC0000000000000000000007 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
+		BC0000000000000000000008 /* BeautyCam.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BeautyCam.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC0000000000000000000009 /* BeautyCamTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BeautyCamTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC0000000000000000000030 /* BeautyCamCapture.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.extensionkit-extension"; includeInIndex = 0; path = BeautyCamCapture.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC0000000000000000000040 /* BeautyCamControls.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BeautyCamControls.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		BC0000000000000000000004 /* BeautyCam */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BeautyCam;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000005 /* BeautyCamTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BeautyCamTests;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000020 /* CameraCore */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CameraCore;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000021 /* CameraIntent */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CameraIntent;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000022 /* BeautyCamCapture */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BeautyCamCapture;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000023 /* BeautyCamControls */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BeautyCamControls;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BC000000000000000000000D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC0000000000000000000010 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC0000000000000000000034 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC0000000000000000000044 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BC0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000004 /* BeautyCam */,
+				BC0000000000000000000020 /* CameraCore */,
+				BC0000000000000000000021 /* CameraIntent */,
+				BC0000000000000000000022 /* BeautyCamCapture */,
+				BC0000000000000000000023 /* BeautyCamControls */,
+				BC0000000000000000000005 /* BeautyCamTests */,
+				BC0000000000000000000006 /* Config */,
+				BC0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000008 /* BeautyCam.app */,
+				BC0000000000000000000009 /* BeautyCamTests.xctest */,
+				BC0000000000000000000040 /* BeautyCamControls.appex */,
+				BC0000000000000000000030 /* BeautyCamCapture.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000006 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000007 /* App.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BC000000000000000000000A /* BeautyCam */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC0000000000000000000017 /* Build configuration list for PBXNativeTarget "BeautyCam" */;
+			buildPhases = (
+				BC000000000000000000000C /* Sources */,
+				BC000000000000000000000D /* Frameworks */,
+				BC000000000000000000000E /* Resources */,
+				BC0000000000000000000050 /* Hide Expiry in Archives */,
+				BC0000000000000000000032 /* Embed ExtensionKit Extensions */,
+				BC0000000000000000000042 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BC0000000000000000000037 /* PBXTargetDependency */,
+				BC0000000000000000000047 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BC0000000000000000000004 /* BeautyCam */,
+				BC0000000000000000000020 /* CameraCore */,
+				BC0000000000000000000021 /* CameraIntent */,
+			);
+			name = BeautyCam;
+			productName = BeautyCam;
+			productReference = BC0000000000000000000008 /* BeautyCam.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BC000000000000000000000B /* BeautyCamTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC000000000000000000001A /* Build configuration list for PBXNativeTarget "BeautyCamTests" */;
+			buildPhases = (
+				BC000000000000000000000F /* Sources */,
+				BC0000000000000000000010 /* Frameworks */,
+				BC0000000000000000000011 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BC0000000000000000000012 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				BC0000000000000000000005 /* BeautyCamTests */,
+			);
+			name = BeautyCamTests;
+			productName = BeautyCamTests;
+			productReference = BC0000000000000000000009 /* BeautyCamTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BC0000000000000000000038 /* BeautyCamCapture */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC0000000000000000000039 /* Build configuration list for PBXNativeTarget "BeautyCamCapture" */;
+			buildPhases = (
+				BC0000000000000000000033 /* Sources */,
+				BC0000000000000000000034 /* Frameworks */,
+				BC0000000000000000000035 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BC0000000000000000000022 /* BeautyCamCapture */,
+				BC0000000000000000000020 /* CameraCore */,
+				BC0000000000000000000021 /* CameraIntent */,
+			);
+			name = BeautyCamCapture;
+			productName = BeautyCamCapture;
+			productReference = BC0000000000000000000030 /* BeautyCamCapture.appex */;
+			productType = "com.apple.product-type.extensionkit-extension";
+		};
+		BC0000000000000000000048 /* BeautyCamControls */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC0000000000000000000049 /* Build configuration list for PBXNativeTarget "BeautyCamControls" */;
+			buildPhases = (
+				BC0000000000000000000043 /* Sources */,
+				BC0000000000000000000044 /* Frameworks */,
+				BC0000000000000000000045 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				BC0000000000000000000023 /* BeautyCamControls */,
+				BC0000000000000000000021 /* CameraIntent */,
+			);
+			name = BeautyCamControls;
+			productName = BeautyCamControls;
+			productReference = BC0000000000000000000040 /* BeautyCamControls.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BC0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+			};
+			buildConfigurationList = BC0000000000000000000014 /* Build configuration list for PBXProject "BeautyCam" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				es,
+			);
+			mainGroup = BC0000000000000000000002;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BC0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BC000000000000000000000A /* BeautyCam */,
+				BC0000000000000000000038 /* BeautyCamCapture */,
+				BC0000000000000000000048 /* BeautyCamControls */,
+				BC000000000000000000000B /* BeautyCamTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BC000000000000000000000E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC0000000000000000000011 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC0000000000000000000035 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC0000000000000000000045 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		BC0000000000000000000050 /* Hide Expiry in Archives */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			name = "Hide Expiry in Archives";
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "\"$SRCROOT/scripts/hide-expiry.sh\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BC000000000000000000000C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC000000000000000000000F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC0000000000000000000033 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC0000000000000000000043 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BC0000000000000000000012 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BC000000000000000000000A /* BeautyCam */;
+			targetProxy = BC0000000000000000000013 /* PBXContainerItemProxy */;
+		};
+		BC0000000000000000000037 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BC0000000000000000000038 /* BeautyCamCapture */;
+			targetProxy = BC0000000000000000000036 /* PBXContainerItemProxy */;
+		};
+		BC0000000000000000000047 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BC0000000000000000000048 /* BeautyCamControls */;
+			targetProxy = BC0000000000000000000046 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BC0000000000000000000015 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BC0000000000000000000007 /* App.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BC0000000000000000000016 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BC0000000000000000000007 /* App.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BC0000000000000000000018 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is used for the live preview and to take photos and videos.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Photos and videos you take are saved to your library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Your latest photos and videos are shown when you tap the picture beside the camera modes.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The microphone records sound for videos and Live Photos.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is saved with photos and videos when Save Location is on.";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		BC0000000000000000000019 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is used for the live preview and to take photos and videos.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Photos and videos you take are saved to your library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Your latest photos and videos are shown when you tap the picture beside the camera modes.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The microphone records sound for videos and Live Photos.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is saved with photos and videos when Save Location is on.";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.photography";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		BC000000000000000000001B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BeautyCam.app/BeautyCam";
+			};
+			name = Debug;
+		};
+		BC000000000000000000001C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BeautyCam.app/BeautyCam";
+			};
+			name = Release;
+		};
+		BC000000000000000000003A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				INFOPLIST_FILE = "Config/Capture-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is used for the live preview and to take photos and videos.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Photos and videos you take are saved to your library.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The microphone records sound for videos and Live Photos.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is saved with photos and videos when Save Location is on.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).capture";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		BC000000000000000000003B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				INFOPLIST_FILE = "Config/Capture-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "The camera is used for the live preview and to take photos and videos.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Photos and videos you take are saved to your library.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "The microphone records sound for videos and Live Photos.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is saved with photos and videos when Save Location is on.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).capture";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		BC000000000000000000004A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				INFOPLIST_FILE = "Config/Controls-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).controls";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		BC000000000000000000004B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = "";
+				INFOPLIST_FILE = "Config/Controls-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).controls";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BC0000000000000000000014 /* Build configuration list for PBXProject "BeautyCam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000015 /* Debug */,
+				BC0000000000000000000016 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC0000000000000000000017 /* Build configuration list for PBXNativeTarget "BeautyCam" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000018 /* Debug */,
+				BC0000000000000000000019 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC000000000000000000001A /* Build configuration list for PBXNativeTarget "BeautyCamTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC000000000000000000001B /* Debug */,
+				BC000000000000000000001C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC0000000000000000000039 /* Build configuration list for PBXNativeTarget "BeautyCamCapture" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC000000000000000000003A /* Debug */,
+				BC000000000000000000003B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC0000000000000000000049 /* Build configuration list for PBXNativeTarget "BeautyCamControls" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC000000000000000000004A /* Debug */,
+				BC000000000000000000004B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BC0000000000000000000001 /* Project object */;
+}

@@ -1,0 +1,33 @@
+name: Release
+
+# Push a tag such as v1.0.0 to publish an unsigned .ipa. Pushing the same tag again replaces it.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    uses: ./.github/workflows/ci.yml
+
+  release:
+    needs: test
+    runs-on: macos-26
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build the app
+        run: scripts/make-ipa.sh "${GITHUB_REF_NAME#v}" "$GITHUB_RUN_NUMBER"
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" build/BeautyCam.ipa --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" build/BeautyCam.ipa --verify-tag --generate-notes --title "BeautyCam ${GITHUB_REF_NAME#v}"
+          fi
